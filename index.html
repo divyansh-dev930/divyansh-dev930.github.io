@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Divyansh Malviya, software engineer and final-year MANIT Bhopal student. Backend systems, applied AI and competitive programming." name="description"/>
+<meta content="#05090f" name="theme-color"/>
+<meta content="Divyansh Malviya | Software Engineering Portfolio" property="og:title"/>
+<meta content="Explore six featured software engineering projects, five project demos, and competitive programming achievements." property="og:description"/>
+<meta content="https://divyansh-dev930.github.io/assets/cosmic-horizon.webp" property="og:image"/>
+<link rel="canonical" href="https://divyansh-dev930.github.io/"/>
+<meta property="og:url" content="https://divyansh-dev930.github.io/"/>
+<title>Divyansh Malviya | Software Engineering Portfolio</title>
+<link href="assets/favicon.svg" rel="icon"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas aria-hidden="true" id="stars">
+</canvas>
+<header class="top">
+<nav aria-label="Main navigation" class="shell nav">
+<a class="brand" href="#home">
+<span class="brand-mark">DM</span>
+<span>Divyansh Malviya</span>
+</a>
+<button aria-controls="navlinks" aria-expanded="false" class="pill mobile" id="menu">Menu ☰</button>
+<div class="navlinks" id="navlinks">
+<a href="#projects">Projects</a>
+<a href="#achievements">Achievements</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a class="nav-contact" href="#contact">Contact</a>
+</div>
+<a class="nav-resume pill" href="assets/Divyansh-Malviya-Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+</nav>
+<div id="progress">
+</div>
+</header>
+<main class="shell" id="main">
+<section class="panel intro" id="home">
+<div class="hero-grid">
+<div class="hero-content">
+<div class="availability"><i></i>Open to internships &amp; 2027 graduate roles</div>
+<p class="hero-kicker">Final-year B.Tech · MANIT Bhopal</p>
+<h1>Divyansh<br/><span>Malviya<span class="hero-period">.</span></span></h1>
+<h2 class="hero-role">I build software that holds up <span>under pressure.</span></h2>
+<p class="hero-description">Backend and full-stack engineering, distributed coordination, real-time systems and applied AI. I turn complex problems into reliable, tested applications.</p>
+<div class="hero-actions"><a class="pill primary" href="assets/Divyansh-Malviya-Resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a><a class="pill secondary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a></div>
+<div class="hero-social"><a href="https://github.com/divyansh-dev930" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/divyansh2023/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:divyanshmalviya9999@gmail.com">Email ↗</a></div>
+</div>
+<aside class="hero-proof" aria-label="Selected engineering outcomes">
+<div class="proof-top"><div class="proof-title"><span class="proof-dot"></span> Engineering in practice</div><span class="proof-label">PROJECT TEST EVIDENCE</span></div>
+<a class="proof-main" href="#project-tomato"><div class="proof-main-text"><span class="proof-project">Tomato Live</span><strong>300<span> orders</span></strong><span>Processed in a 103.87-second simulation</span></div><div class="proof-main-right"><span class="proof-mini">↗</span><strong>0</strong><span>double assignments</span></div></a>
+<a class="proof-worker" href="#project-scheduler"><div class="proof-worker-copy"><strong>8 competing workers</strong><span>Distributed Task Scheduler</span></div><div class="worker-diagram" aria-label="Eight competing workers, one accepted result"><div class="worker-cluster" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="worker-arrow" aria-hidden="true">→</div><span class="worker-result"><b>1</b> result</span></div></a>
+<a class="proof-judge" href="#project-judge"><strong>128</strong><div><b>Generated test inputs</b><span>Online Coding Judge · differential testing</span></div><span class="proof-mini">↗</span></a>
+<div class="proof-footer"><span>Explore the architecture and test evidence.</span><a href="#projects">All projects ↓</a></div>
+</aside>
+</div>
+<div class="info-grid">
+<div>
+<span class="tile-icon">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z">
+</path>
+<circle cx="12" cy="10" r="2.5">
+</circle>
+</svg>
+</span>Bhopal, India</div>
+<div>
+<span class="tile-icon">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M12 7v5l3 2">
+</path>
+</svg>
+</span>
+<time id="clock">IST</time>
+</div>
+<div class="email-cell">
+<span class="tile-icon">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="14" rx="2" width="18" x="3" y="5">
+</rect>
+<path d="m3 7 9 6 9-6">
+</path>
+</svg>
+</span>
+<a href="mailto:divyanshmalviya9999@gmail.com">divyanshmalviya9999@gmail.com</a>
+<button aria-label="Copy email" class="tiny" id="copy" title="Copy email">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="12" rx="2" width="12" x="8" y="8">
+</rect>
+<path d="M16 8V4H4v12h4">
+</path>
+</svg>
+</button>
+</div>
+<div>
+<span class="tile-icon">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="m2 9 10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 9v7">
+</path>
+</svg>
+</span>MANIT Bhopal · Class of 2027</div>
+</div>
+<div class="social-row">
+<a class="pill" href="assets/Divyansh-Malviya-Resume.pdf" download="Divyansh-Malviya-Resume.pdf">Download résumé ↓</a>
+<a class="pill" href="mailto:divyanshmalviya9999@gmail.com">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="14" rx="2" width="18" x="3" y="5">
+</rect>
+<path d="m3 7 9 6 9-6">
+</path>
+</svg>Email</a>
+<a class="pill" href="https://github.com/divyansh-dev930" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.6 9.6 0 0 1 12 6.83c.85 0 1.71.12 2.51.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor" stroke="none">
+</path>
+</svg>GitHub</a>
+<a class="pill" href="https://www.linkedin.com/in/divyansh2023/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="18" rx="2" width="18" x="3" y="3">
+</rect>
+<path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4">
+</path>
+</svg>LinkedIn</a>
+<a class="pill" href="https://leetcode.com/u/divyansh_2005/" rel="noopener noreferrer" target="_blank">LeetCode ↗</a>
+<a class="pill" href="https://www.codechef.com/users/divyansh_379" rel="noopener noreferrer" target="_blank">CodeChef ↗</a>
+</div>
+</section>
+
+<section class="panel" id="projects">
+<div class="section-heading"><div><h2>Selected engineering work</h2><p class="section-lead">Six featured projects · five hosted demo links · source code and architecture.</p></div><span class="project-result" aria-live="polite"><strong id="project-count">15</strong> projects</span></div>
+
+<div class="project-tools">
+<div class="filter-row">
+<button aria-pressed="true" class="filter" data-filter="All">All</button>
+<button aria-pressed="false" class="filter" data-filter="AI &amp; data">AI &amp; data</button>
+<button aria-pressed="false" class="filter" data-filter="Backend">Backend</button>
+<button aria-pressed="false" class="filter" data-filter="Systems">Systems</button>
+<button aria-pressed="false" class="filter" data-filter="Full stack">Full stack</button>
+<button aria-pressed="false" class="filter" id="expand-all">Expand all</button>
+</div>
+<input aria-label="Search projects" id="project-search" placeholder="Search projects or technologies…" type="search"/>
+</div>
+<div class="project-list">
+<div class="featured-heading"><h3>Featured projects</h3><p>Explore the demos and engineering decisions behind each build.</p></div>
+<div class="featured-grid">
+<article class="project featured" data-category="Backend" id="project-scheduler" style="--project-accent:#7ab5ff">
+<div class="featured-head">
+<span class="featured-category">Jul – Oct 2026 · Distributed systems</span>
+<h3>Distributed Task Scheduler</h3>
+<p>Fault-tolerant job coordination with worker leases, fencing tokens and durable audit history.</p>
+</div>
+<div class="project-visual" aria-label="Task coordination: Queue to Lease to Worker to Result"><div class="visual-top"><span>Task coordination</span><span>Conceptual flow</span></div><div class="micro-flow"><span class="micro-node">Queue</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Lease</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Worker</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Result</span></div><div class="visual-caption"><span class="visual-dot"></span>Single accepted result</div></div>
+<div class="metrics">
+<span>
+<b>1 / 8</b>
+<small>accepted result / competing workers</small>
+</span>
+<span>
+<b>100</b>
+<small>events stored per room</small>
+</span>
+<span>
+<b>7 / 7</b>
+<small>automated tests passed</small>
+</span>
+</div>
+<div class="tags">
+<span class="tag">TypeScript</span>
+<span class="tag">Node.js</span>
+<span class="tag">SQLite</span>
+<span class="tag">Docker</span>
+<span class="tag">Cloudflare Workers</span>
+</div>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/distributed-task-scheduler" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a class="pill demo" href="https://distributed-task-scheduler-d930.divyansh-dev930.workers.dev/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+</div>
+<details class="technical">
+<summary>Technical details <span>+</span>
+</summary>
+<ul>
+<li>Prevented duplicate job completion with transactional coordination, worker leases and fencing tokens.</li>
+<li>Implemented SQLite-backed audit logging and API inspection of the latest 25 state transitions.</li>
+<li>Validated queue persistence, retries, cancellation, idempotency and restart recovery.</li>
+</ul>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Job queue</button>
+<button class="node" data-stage="2">Coordinator</button>
+<button class="node" data-stage="3">Worker lease</button>
+<button class="node" data-stage="4">Fenced result</button>
+</div>
+<p class="stage-hint" aria-live="polite">Conceptual flow · select a stage to explore.</p>
+</details>
+</details>
+</article>
+<article class="project featured" data-category="Full stack" id="project-editor" style="--project-accent:#b39bff">
+<div class="featured-head">
+<span class="featured-category">Jan – Apr 2026 · Full stack</span>
+<h3>Real-Time Collaborative Code Editor</h3>
+<p>A revision-aware collaborative editor that detects conflicting edits and supports document recovery.</p>
+</div>
+<div class="project-visual" aria-label="Revision workflow: Editors to Revision API to Conflict check to History"><div class="visual-top"><span>Revision workflow</span><span>Conceptual flow</span></div><div class="micro-flow"><span class="micro-node">Editors</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Revision API</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Conflict check</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">History</span></div><div class="visual-caption"><span class="visual-dot"></span>Concurrent edit safety</div></div>
+<div class="metrics">
+<span>
+<b>2</b>
+<small>simultaneous edits tested</small>
+</span>
+<span>
+<b>15</b>
+<small>recent revisions recoverable</small>
+</span>
+<span>
+<b>6 / 6</b>
+<small>automated tests passed</small>
+</span>
+</div>
+<div class="tags">
+<span class="tag">JavaScript</span>
+<span class="tag">TypeScript</span>
+<span class="tag">Node.js</span>
+<span class="tag">SQLite</span>
+<span class="tag">HTML / CSS</span>
+<span class="tag">Docker</span>
+</div>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/real-time-code-editor" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a class="pill demo" href="https://real-time-code-editor-d930.divyansh-dev930.workers.dev/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+</div>
+<details class="technical">
+<summary>Technical details <span>+</span>
+</summary>
+<ul>
+<li>Prevented silent overwrites using optimistic concurrency control, revision validation and conflict detection.</li>
+<li>Implemented transactional SQLite revision storage and version-controlled restoration.</li>
+<li>Validated concurrent writes, room isolation, real-time event delivery and conflict-aware merging.</li>
+</ul>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Clients</button>
+<button class="node" data-stage="2">Revision API</button>
+<button class="node" data-stage="3">Conflict check</button>
+<button class="node" data-stage="4">History</button>
+</div>
+<p class="stage-hint" aria-live="polite">Conceptual flow · select a stage to explore.</p>
+</details>
+</details>
+</article>
+<article class="project featured" data-category="Systems|Backend" id="project-memory" style="--project-accent:#64dfc3">
+<div class="featured-head"><span class="featured-category">Systems programming · Data infrastructure</span><h3>In-Memory Database</h3><p>An in-memory key-value database built around C++20, TCP networking, concurrent client handling and cache-management policies.</p></div>
+<div class="project-visual" aria-label="Storage lifecycle: TCP client to Command to Memory to TTL / LRU"><div class="visual-top"><span>Storage lifecycle</span><span>Conceptual flow</span></div><div class="micro-flow"><span class="micro-node">TCP client</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Command</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Memory</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">TTL / LRU</span></div><div class="visual-caption"><span class="visual-dot"></span>Key-value storage</div></div>
+<div class="metrics"><span><b>C++20</b><small>native implementation</small></span><span><b>TTL</b><small>key expiration</small></span><span><b>LRU</b><small>eviction policy</small></span></div><div class="tags"><span class="tag">C++20</span><span class="tag">TCP</span><span class="tag">Multithreading</span><span class="tag">TTL</span><span class="tag">LRU</span></div>
+<div class="links"><a class="pill" href="https://github.com/divyansh-dev930/in-memory-database" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="pill demo" href="https://in-memory-database-d930.divyansh-dev930.workers.dev/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+<details class="technical"><summary>Technical details <span>+</span></summary><ul><li>Implemented a TCP-based in-memory database with multithreaded client handling.</li><li>Designed key expiration through time-to-live (TTL) and least-recently-used eviction (LRU).</li><li>Explore the hosted demonstration separately from the native C++ repository.</li></ul><details class="architecture"><summary>Architecture overview <span>+</span></summary><div class="flow"><button class="node" data-stage="1">TCP client</button><button class="node" data-stage="2">Request handler</button><button class="node" data-stage="3">Key-value store</button><button class="node" data-stage="4">TTL / LRU</button></div><p class="stage-hint" aria-live="polite">Conceptual flow · select a stage to explore.</p></details></details></article>
+<article class="project featured" data-category="Full stack|Systems" id="project-judge" style="--project-accent:#ffd17e">
+<div class="featured-head"><span class="featured-category">Developer tools · Automated testing</span><h3>Online Coding Judge</h3><p>A coding-judge workflow for comparing implementations, finding failing inputs, minimizing counterexamples and replaying regressions.</p></div>
+<div class="project-visual" aria-label="Test workflow: Inputs to Compare to Minimize to Replay"><div class="visual-top"><span>Test workflow</span><span>Conceptual flow</span></div><div class="micro-flow"><span class="micro-node">Inputs</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Compare</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Minimize</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Replay</span></div><div class="visual-caption"><span class="visual-dot"></span>Counterexample analysis</div></div>
+<div class="metrics"><span><b>128</b><small>generated test inputs</small></span><span><b>Diff</b><small>differential testing</small></span><span><b>Replay</b><small>regression cases</small></span></div><div class="tags"><span class="tag">Differential testing</span><span class="tag">Input generation</span><span class="tag">Counterexamples</span><span class="tag">Timeouts</span><span class="tag">Regression replay</span></div>
+<div class="links"><a class="pill" href="https://github.com/divyansh-dev930/online-coding-judge" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="pill demo" href="https://online-coding-judge-d930.divyansh-dev930.workers.dev/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+<details class="technical"><summary>Technical details <span>+</span></summary><ul><li>Demonstrated differential testing across 128 generated inputs.</li><li>Reduced failing inputs to smaller counterexamples and replayed regression cases.</li><li>Included timeout handling in the testing workflow.</li></ul><details class="architecture"><summary>Architecture overview <span>+</span></summary><div class="flow"><button class="node" data-stage="1">Test generation</button><button class="node" data-stage="2">Compare outputs</button><button class="node" data-stage="3">Reduce failure</button><button class="node" data-stage="4">Replay regression</button></div><p class="stage-hint" aria-live="polite">Conceptual flow · select a stage to explore.</p></details></details></article>
+<article class="project featured" data-category="Backend" id="project-analytics" style="--project-accent:#79d9ff">
+<div class="featured-head">
+<span class="featured-category">Aug – Oct 2025 · Backend engineering</span>
+<h3>URL Shortener &amp; Analytics Platform</h3>
+<p>A transaction-safe URL shortener with click idempotency, A/B routing and analytics.</p>
+</div>
+<div class="project-visual" aria-label="Request routing: Short URL to Deduplicate to Route A / B to Aggregate"><div class="visual-top"><span>Request routing</span><span>Conceptual flow</span></div><div class="micro-flow"><span class="micro-node">Short URL</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Deduplicate</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Route A / B</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Aggregate</span></div><div class="visual-caption"><span class="visual-dot"></span>Idempotent analytics</div></div>
+<div class="metrics">
+<span>
+<b>12</b>
+<small>concurrent duplicate requests</small>
+</span>
+<span>
+<b>2</b>
+<small>A/B destination URLs</small>
+</span>
+<span>
+<b>6 / 6</b>
+<small>automated tests passed</small>
+</span>
+</div>
+<div class="tags">
+<span class="tag">TypeScript</span>
+<span class="tag">Node.js</span>
+<span class="tag">SQLite</span>
+<span class="tag">REST APIs</span>
+<span class="tag">Docker</span>
+<span class="tag">GitHub Actions</span>
+</div>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/url-shortener_new" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a class="pill demo" href="https://url-shortener-d930.divyansh-dev930.workers.dev/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+</div>
+<details class="technical">
+<summary>Technical details <span>+</span>
+</summary>
+<ul>
+<li>Eliminated duplicate click counting using request-level idempotency and transactional operations.</li>
+<li>Implemented alternating A/B request routing and SQL-based daily click aggregation.</li>
+<li>Validated authorization, expiration, alias collisions, traffic suspension and duplicate handling.</li>
+</ul>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Short link</button>
+<button class="node" data-stage="2">Idempotency</button>
+<button class="node" data-stage="3">A/B router</button>
+<button class="node" data-stage="4">Analytics</button>
+</div>
+<p class="stage-hint" aria-live="polite">Conceptual flow · select a stage to explore.</p>
+</details>
+</details>
+</article>
+<article class="project featured" data-category="Backend" id="project-tomato" style="--project-accent:#ff9a93">
+<div class="featured-head">
+<span class="featured-category">Nov 2025 – Jan 2026 · Backend &amp; AI</span>
+<h3>Tomato Live</h3>
+<p>Real-time food delivery backend with asynchronous order dispatch, secure APIs and AI-powered support.</p>
+</div>
+<div class="project-visual" aria-label="Order dispatch: Order API to Worker to Redis GEO to Rider"><div class="visual-top"><span>Order dispatch</span><span>Conceptual flow</span></div><div class="micro-flow"><span class="micro-node">Order API</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Worker</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Redis GEO</span><span class="micro-arrow" aria-hidden="true">→</span><span class="micro-node">Rider</span></div><div class="visual-caption"><span class="visual-dot"></span>Atomic assignment</div></div>
+<div class="metrics">
+<span>
+<b>300</b>
+<small>simulated orders</small>
+</span>
+<span>
+<b>103.87s</b>
+<small>simulation time</small>
+</span>
+<span>
+<b>0</b>
+<small>double assignments / capacity violations</small>
+</span>
+</div>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">FastAPI</span>
+<span class="tag">PostgreSQL</span>
+<span class="tag">Redis GEO</span>
+<span class="tag">JWT</span>
+<span class="tag">Gemini AI</span>
+</div>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/tomato-live" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</div>
+<details class="technical">
+<summary>Technical details <span>+</span>
+</summary>
+<ul>
+<li>Processed 300 simulated orders using FastAPI, PostgreSQL and Redis with asynchronous dispatch.</li>
+<li>Used transactional assignment logic and Redis GEO for 100 simulated riders.</li>
+<li>Secured customer, rider and administrator roles with JWT, role-based authorization and request validation.</li>
+</ul>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Order API</button>
+<button class="node" data-stage="2">Dispatch worker</button>
+<button class="node" data-stage="3">Redis GEO</button>
+<button class="node" data-stage="4">Rider assignment</button>
+</div>
+<p class="stage-hint" aria-live="polite">Conceptual flow · select a stage to explore.</p>
+</details>
+</details>
+</article>
+</div>
+<h3 id="more-projects" class="archive-title">More projects <span>9 additional builds</span></h3>
+<div class="archive-grid">
+<details class="project" data-category="AI &amp; data" id="project-1">
+<summary>
+<span>Enterprise Agentic RAG Assistant</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Jan 2026 – Feb 2026 · AI engineering</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/Enterprise-Agentic-RAG" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A document question-answering assistant with semantic retrieval, agent orchestration, structured outputs and guardrails.</p>
+<ul>
+<li>Automated ingestion and embeddings with semantic search in ChromaDB.</li>
+<li>LLM evaluation, tool calling and structured responses.</li>
+<li>Unit-tested FastAPI, Docker and GitHub Actions; résumé reports 85% lower deployment time.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">LangGraph</span>
+<span class="tag">Gemini</span>
+<span class="tag">FastAPI</span>
+<span class="tag">ChromaDB</span>
+<span class="tag">Docker</span>
+</div>
+<div class="metrics">
+<span>
+<b>60%</b> higher relevance</span>
+<span>
+<b>70%</b> fewer hallucinations</span>
+<span>
+<b>45%</b> lower retrieval latency</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Documents</button>
+<button class="node" data-stage="2">Retrieval</button>
+<button class="node" data-stage="3">Agent</button>
+<button class="node" data-stage="4">Answer</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+</div>
+</details>
+<details class="project" data-category="Backend" id="project-2">
+<summary>
+<span>URL Shortener (original implementation)</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Mar 2026 – May 2026 · Backend engineering</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/URL-Shortener" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A layered Node.js and TypeScript service with versioned REST and tRPC APIs, optimized MongoDB lookups and atomic click counters.</p>
+<ul>
+<li>Unique indexes and atomic counters to prevent duplicate short links.</li>
+<li>Lookup latency reduced from 120 ms to 42 ms according to the résumé.</li>
+<li>Input validation, unit/API tests, CI/CD and documentation; résumé reports 80% fewer bugs and 50% lower release time.</li>
+</ul>
+<div class="tags">
+<span class="tag">Node.js</span>
+<span class="tag">TypeScript</span>
+<span class="tag">Express.js</span>
+<span class="tag">MongoDB</span>
+<span class="tag">tRPC</span>
+</div>
+<div class="metrics">
+<span>
+<b>500+</b> req/s</span>
+<span>
+<b>&lt;40 ms</b> p95 redirect</span>
+<span>
+<b>65%</b> lower lookup latency</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Long URL</button>
+<button class="node" data-stage="2">API</button>
+<button class="node" data-stage="3">Index</button>
+<button class="node" data-stage="4">Redirect</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+</div>
+</details>
+<details class="project" data-category="Full stack" id="project-3">
+<summary>
+<span>Full-Stack FastAPI Template</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Dec 2025 – Oct 2026 · Starter template</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/Full-Stack-FastAPI-Template" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A reusable application starter combining a typed Python API, React frontend, relational database and development tooling.</p>
+<ul>
+<li>JWT authentication, secure password hashing and password recovery.</li>
+<li>Pytest and Playwright testing, Docker Compose and GitHub Actions.</li>
+<li>Automatically generated frontend client and responsive dashboard.</li>
+</ul>
+<div class="tags">
+<span class="tag">FastAPI</span>
+<span class="tag">React</span>
+<span class="tag">TypeScript</span>
+<span class="tag">PostgreSQL</span>
+<span class="tag">Docker</span>
+<span class="tag">SQLModel</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">React</button>
+<button class="node" data-stage="2">FastAPI</button>
+<button class="node" data-stage="3">SQLModel</button>
+<button class="node" data-stage="4">PostgreSQL</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+<p class="credit">Source credit: <a href="https://github.com/fastapi/full-stack-fastapi-template" rel="noopener noreferrer" target="_blank">FastAPI upstream template ↗</a>
+</p>
+</div>
+</details>
+<details class="project" data-category="Full stack" id="project-4">
+<summary>
+<span>Pharma-Net Platform</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Multi-tenant SaaS</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/Pharma-Net-Platform" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A pharmaceutical logistics platform with a shared API and a pharmacy administration dashboard for inventory, orders and billing.</p>
+<ul>
+<li>Repository includes modules for auth, inventory, orders, payments, billing and reports.</li>
+<li>Project documentation describes tenant isolation using pharmacyId and role-based access.</li>
+<li>Audit logging and inventory transactions support the regulatory simulation.</li>
+</ul>
+<div class="tags">
+<span class="tag">React</span>
+<span class="tag">TypeScript</span>
+<span class="tag">Express.js</span>
+<span class="tag">MongoDB</span>
+<span class="tag">JWT</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Dashboard</button>
+<button class="node" data-stage="2">Tenant API</button>
+<button class="node" data-stage="3">Inventory</button>
+<button class="node" data-stage="4">MongoDB</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+<p class="credit">Source credit: <a href="https://github.com/GirumY4/pharma-net-platform" rel="noopener noreferrer" target="_blank">Upstream project identified in documentation ↗</a>
+</p>
+</div>
+</details>
+<details class="project" data-category="Full stack" id="project-5">
+<summary>
+<span>Study Buddy</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Education platform</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/Study-Buddy" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A Django web application that helps students discover study partners, create topic-based rooms and collaborate.</p>
+<ul>
+<li>Topic search, account registration, profile editing and study-room creation.</li>
+<li>Docker configuration and GitHub Actions deployment workflow documented in the repository.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">Django</span>
+<span class="tag">SQLite</span>
+<span class="tag">JavaScript</span>
+<span class="tag">Docker</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Students</button>
+<button class="node" data-stage="2">Study rooms</button>
+<button class="node" data-stage="3">Django</button>
+<button class="node" data-stage="4">SQLite</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+<p class="credit">Source credit: <a href="https://github.com/abhikalparya/StudyBuddy" rel="noopener noreferrer" target="_blank">Upstream repository identified in README ↗</a>
+</p>
+</div>
+</details>
+<details class="project" data-category="Full stack" id="project-6">
+<summary>
+<span>Splitwise Clone</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Expense sharing</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/Splitwise-Clone" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A MERN application exploring shared expenses, balance tracking and settlement workflows.</p>
+<ul>
+<li>Separate React client and Node.js server.</li>
+<li>Repository documents dashboard, expense entry and settlement screens.</li>
+</ul>
+<div class="tags">
+<span class="tag">MongoDB</span>
+<span class="tag">Express.js</span>
+<span class="tag">React</span>
+<span class="tag">Node.js</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Expense</button>
+<button class="node" data-stage="2">API</button>
+<button class="node" data-stage="3">Balances</button>
+<button class="node" data-stage="4">Settle up</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+</div>
+</details>
+<details class="project" data-category="AI &amp; data" id="project-7">
+<summary>
+<span>AI Quiz Application</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Interactive web app</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/AI-Quiz-Application" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+<a class="pill" href="https://ai-quiz-application.vercel.app/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Live demo ↗</a>
+</div>
+</div>
+<p>A responsive quiz interface with question progress, instant feedback, score summaries and locally persisted results.</p>
+<ul>
+<li>Home, quiz and results pages with client-side navigation.</li>
+<li>Persistent results using browser local storage.</li>
+<li>The repository describes it as AI-powered; its documented features focus on the quiz experience.</li>
+</ul>
+<div class="tags">
+<span class="tag">React</span>
+<span class="tag">React Router</span>
+<span class="tag">Tailwind CSS</span>
+<span class="tag">Local Storage</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Quiz</button>
+<button class="node" data-stage="2">Answers</button>
+<button class="node" data-stage="3">Results</button>
+<button class="node" data-stage="4">Storage</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+</div>
+</details>
+<details class="project" data-category="Full stack" id="project-8">
+<summary>
+<span>SAP UI5 Enterprise Event Management</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Enterprise sample</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/SAP-UI5-Enterprise-Event-Management-Application" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>An event-registration showcase with freestyle SAPUI5, a Fiori elements administration interface and a CAP backend.</p>
+<ul>
+<li>Two UI applications for attendees and administrators.</li>
+<li>OData V4 draft handling for non-final datasets.</li>
+<li>Local sample uses an in-memory database and does not cover production deployment.</li>
+</ul>
+<div class="tags">
+<span class="tag">SAPUI5</span>
+<span class="tag">Fiori</span>
+<span class="tag">CAP</span>
+<span class="tag">Node.js</span>
+<span class="tag">OData V4</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Registration</button>
+<button class="node" data-stage="2">OData V4</button>
+<button class="node" data-stage="3">CAP</button>
+<button class="node" data-stage="4">Admin UI</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+<p class="credit">Source credit: <a href="https://github.com/SAP-samples/ui5-cap-event-app" rel="noopener noreferrer" target="_blank">SAP sample · Apache 2.0 ↗</a>
+</p>
+</div>
+</details>
+<details class="project" data-category="AI &amp; data" id="project-9">
+<summary>
+<span>Multi-Agent Sales Automation</span>
+<span class="project-num" aria-hidden="true">+</span>
+</summary>
+<div class="project-body">
+<div class="project-meta">
+<span>Agent orchestration</span>
+<div class="links">
+<a class="pill" href="https://github.com/divyansh-dev930/Multi-Agent-Sales-Automation" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2">
+</path>
+</svg>Repository ↗</a>
+</div>
+</div>
+<p>A simulated sales organization using specialized agents to coordinate quotes, stock, transactions and financial analysis.</p>
+<ul>
+<li>Five documented roles: orchestrator, inventory, quoting, sales and business advisor.</li>
+<li>Persistent database state, automatic reorder thresholds and transaction logs.</li>
+<li>CSV-based evaluation of the simulated workflow.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">SQLite</span>
+<span class="tag">Multi-agent systems</span>
+<span class="tag">Tool calling</span>
+</div>
+<details class="architecture">
+<summary>Architecture overview <span>+</span>
+</summary>
+<div class="flow">
+<button class="node" data-stage="1">Request</button>
+<button class="node" data-stage="2">Orchestrator</button>
+<button class="node" data-stage="3">Agents</button>
+<button class="node" data-stage="4">Ledger</button>
+</div>
+<p aria-live="polite" class="stage-hint">Conceptual flow · select a stage to explore.</p>
+</details>
+<p class="credit">Source credit: <a href="https://github.com/sanjeet207/Multi-Agent-Sales-Automation" rel="noopener noreferrer" target="_blank">Upstream repository identified in README ↗</a>
+</p>
+</div>
+</details>
+</div>
+<p hidden="" id="no-results">No matching projects. Try another search.</p>
+</div>
+</section>
+<section class="panel" id="achievements">
+<div class="section-heading"><div><h2>Competitive programming</h2><p class="section-lead">Algorithmic problem solving and contest performance.</p></div></div>
+<div class="achievement-grid">
+<a class="achievement achievement-leet" href="https://leetcode.com/u/divyansh_2005/" target="_blank" rel="noopener noreferrer">
+<span class="achievement-platform">LeetCode <span>↗</span>
+</span>
+<strong>Guardian</strong>
+<span class="achievement-rank">Global rank <b>9</b>
+</span>
+<p>Biweekly Contest 196</p>
+</a>
+<a class="achievement achievement-chef" href="https://www.codechef.com/users/divyansh_379" target="_blank" rel="noopener noreferrer">
+<span class="achievement-platform">CodeChef <span>↗</span>
+</span>
+<strong>5 Star Coder</strong>
+<span class="achievement-rank">Global rank <b>6</b>
+</span>
+<p>Starters 267</p>
+</a>
+<div class="achievement achievement-dsa">
+<span class="achievement-platform">Problem solving</span>
+<strong>2,000+</strong>
+<span class="achievement-rank">DSA problems solved</span>
+<p>Across competitive programming platforms</p>
+</div>
+</div>
+</section>
+<section class="panel" id="about">
+<h2>About me</h2>
+<div class="prose about-grid">
+<div>
+<p>I'm a final-year B.Tech student in <strong>Mathematics and Data Science at MANIT Bhopal</strong>, graduating in May 2027. I enjoy turning complex problems into maintainable software, from transactional backend services to responsive web applications.</p>
+<p>My current focus is distributed coordination, real-time collaboration, systems programming, API reliability and applied AI. I approach development through careful debugging, automated tests and clear technical documentation.</p>
+</div>
+<div class="about-focus">
+<h3>Areas of interest</h3>
+<ul>
+<li>Distributed systems &amp; concurrency</li>
+<li>Backend &amp; full-stack engineering</li>
+<li>Applied AI, RAG &amp; tool calling</li>
+<li>Data structures &amp; algorithms</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="panel" id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill"><span class="skill-icon" style="--logo:#7ab5ff"><span>TCP</span></span>TCP networking</div>
+<div class="skill"><span class="skill-icon" style="--logo:#65ddc7"><span>MT</span></span>Multithreading</div>
+<div class="skill"><span class="skill-icon" style="--logo:#ffd17e"><span>DT</span></span>Differential testing</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#f9d55c">
+<span>Py</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" height="22" loading="lazy" width="22"/>
+</span>Python</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#f89820">
+<span>J</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" height="22" loading="lazy" width="22"/>
+</span>Java</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#76a9ef">
+<span>C++</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" height="22" loading="lazy" width="22"/>
+</span>C++</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#f7df1e">
+<span>JS</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" height="22" loading="lazy" width="22"/>
+</span>JavaScript</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#65aafa">
+<span>TS</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" height="22" loading="lazy" width="22"/>
+</span>TypeScript</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#8cc84b">
+<span>JS</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" height="22" loading="lazy" width="22"/>
+</span>Node.js</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#ccc">
+<span>Ex</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" height="22" loading="lazy" width="22"/>
+</span>Express.js</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#49c7af">
+<span>F</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" height="22" loading="lazy" width="22"/>
+</span>FastAPI</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#61dafb">
+<span>R</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" height="22" loading="lazy" width="22"/>
+</span>React</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#8bb8f0">
+<span>Pg</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" height="22" loading="lazy" width="22"/>
+</span>PostgreSQL</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#6fbf73">
+<span>M</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" height="22" loading="lazy" width="22"/>
+</span>MongoDB</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#8cb4f0">
+<span>SQL</span>
+</span>SQL</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b6b7ff">
+<span>LG</span>
+</span>LangGraph</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#8ea9ff">
+<span>✦</span>
+</span>Gemini</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#ffb17f">
+<span>Ch</span>
+</span>ChromaDB</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#c2b5f8">
+<span>RAG</span>
+</span>RAG</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#76c9ff">
+<span>tR</span>
+</span>tRPC</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#c7c7c7">
+<span>API</span>
+</span>REST APIs</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#f0a55a">
+<span>ML</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" height="22" loading="lazy" width="22"/>
+</span>Scikit-learn</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#55afff">
+<span>D</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" height="22" loading="lazy" width="22"/>
+</span>Docker</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#f06b51">
+<span>G</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" height="22" loading="lazy" width="22"/>
+</span>Git</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#7ba8ff">
+<span>CI</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" height="22" loading="lazy" width="22"/>
+</span>GitHub Actions</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#ff8350">
+<span>P</span>
+<img alt="" data-logo="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" height="22" loading="lazy" width="22"/>
+</span>Postman</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>CI</span>
+</span>CI/CD</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>SD</span>
+</span>System Design</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>{}</span>
+</span>DSA &amp; OOP</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>✓</span>
+</span>Unit &amp; API Testing</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>LLM</span>
+</span>LLM Evaluation</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>↗</span>
+</span>Tool Calling</div>
+<div class="skill">
+<span class="skill-icon" style="--logo:#b8b8b8">
+<span>⌕</span>
+</span>Debugging</div>
+</div>
+</section>
+<section class="panel" id="education">
+<h2>Education</h2>
+<div class="education">
+<div class="edu-top">
+<strong>Maulana Azad National Institute of Technology (MANIT), Bhopal</strong>
+<span class="rating">2023 — 2027 (expected)</span>
+</div>
+<p>
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="m2 9 10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 9v7">
+</path>
+</svg> B.Tech Mathematics and Data Science · CGPA 8.35/10</p>
+<p>
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z">
+</path>
+<circle cx="12" cy="10" r="2.5">
+</circle>
+</svg> Bhopal, Madhya Pradesh, India</p>
+</div>
+</section>
+<section class="panel contact" id="contact">
+<h2>Let's connect</h2>
+<div class="prose">
+<p>Open to 6-month software engineering internships and 2027 graduate / full-time roles.</p>
+<p>
+<a class="contact-email" href="mailto:divyanshmalviya9999@gmail.com">divyanshmalviya9999@gmail.com</a>
+</p>
+<div class="social-row">
+<a class="pill" href="mailto:divyanshmalviya9999@gmail.com">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="14" rx="2" width="18" x="3" y="5">
+</rect>
+<path d="m3 7 9 6 9-6">
+</path>
+</svg>Email me</a>
+<a class="pill" href="https://www.linkedin.com/in/divyansh2023/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="18" rx="2" width="18" x="3" y="3">
+</rect>
+<path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4">
+</path>
+</svg>LinkedIn</a>
+<button class="pill" id="copy-bottom">
+<svg aria-hidden="true" class="ico" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="12" rx="2" width="12" x="8" y="8">
+</rect>
+<path d="M16 8V4H4v12h4">
+</path>
+</svg>Copy email</button><button class="pill" id="copy-portfolio" type="button">Copy portfolio link</button>
+</div>
+</div>
+</section>
+<section aria-label="Personal philosophy" class="panel quote-panel">
+<h2>“LET CURIOSITY BE THE COMPASS, COURAGE THE FUEL, AND THE IMPOSSIBLE JUST THE BEGINNING.”</h2>
+<button aria-label="View cosmic landscape full screen" class="landscape" id="landscape">
+<img alt="A luminous Milky Way and moon above snowy mountains reflected in an alpine lake" height="941" loading="lazy" src="assets/cosmic-horizon.webp" width="1672"/>
+<span class="image-expand">↗ Expand</span>
+</button>
+</section>
+<footer class="footer">
+<span>© <span id="year">2026</span> Divyansh Malviya</span>
+<div>
+<a href="#about">About</a>
+<a href="#achievements">Achievements</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="blog/index.html">Blog</a>
+</div>
+</footer>
+</main>
+<div aria-label="Site tools" class="utility">
+<button aria-label="Quick navigation" id="command" title="Quick navigation (Ctrl+K)">⌘</button>
+<button aria-label="Toggle theme" id="theme" title="Toggle theme">☼</button>
+<button aria-label="Pause background animation" aria-pressed="false" id="motion" title="Pause background animation">Ⅱ</button>
+<button aria-label="Replay welcome" id="replay" title="Replay welcome">↻</button>
+<button aria-label="Back to top" id="top" title="Back to top">↑</button>
+</div>
+<dialog aria-labelledby="palette-title" id="palette">
+<div class="dialog-head">
+<h2 id="palette-title">Quick navigation</h2>
+<button class="pill" data-close="palette">Esc</button>
+</div>
+<input aria-label="Search commands" id="command-search" placeholder="Find a section, project or action…"/>
+<div id="commands">
+</div>
+</dialog>
+<dialog aria-label="Cosmic landscape" id="image-dialog">
+<button class="pill close-image" data-close="image-dialog">Close ✕</button>
+<img alt="Full-size cosmic mountain landscape" src="assets/cosmic-horizon.webp"/>
+</dialog>
+<div hidden="" id="welcome">
+<div class="welcome-word">• <span id="greeting">Hello</span>
+</div>
+<button class="pill" id="skip-intro">Skip intro ↗</button>
+</div>
+<div aria-live="polite" id="toast" role="status">
+</div>
+</body>
+</html>
